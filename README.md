@@ -24,7 +24,7 @@ Minh chứng câu 3:
 
 Câu 4: Muốn thêm chương trình Thống kê sĩ số từng môn, có phải sửa chương trình Đăng ký không? 
 
-Trả lời : Không cần sửa chương trình Đăng ký. Nhờ mô hình Publish/Subscribe (Fanout Exchange) tạo sự tách rời (loose coupling), chương trình Đăng ký chỉ gửi thông báo lên exchange mà không cần biết có bao nhiêu consumer. Chỉ cần viết thêm chương trình Thống kê sĩ số, tạo một queue riêng và bind vào    dangky_mon_exchange là nhận được thông báo.
+Trả lời : Không cần sửa chương trình Đăng ký. Nhờ mô hình Publish/Subscribe tạo sự tách rời, chương trình Đăng ký chỉ gửi thông báo lên exchange mà không cần biết có bao nhiêu consumer. Chỉ cần viết thêm chương trình Thống kê sĩ số, tạo một queue riêng và bind vào dangky_mon_exchange là nhận được thông báo.
 
 Minh chứng câu 4:
 <img width="3840" height="1080" alt="câu 4" src="https://github.com/user-attachments/assets/e88a00cf-4496-4827-a48f-4089adf4e4b8" />
